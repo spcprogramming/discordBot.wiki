@@ -1,10 +1,10 @@
 This bot is a simple core discord bot that has a modular design so that we can add functionality to it as we go. The bot is written in Python and uses the Discord.py api.
 ***
-**A proposed example interaction:**
-`User: !addreminder "Club Meeting" 11/25/19`
-`Bot: Reminder, "Club Meeting" set for November 25th 2019. Type !confirm to confirm`
-`User: !confirm`
-`Bot: Reminder Confirmed, User.`
+**A proposed example interaction:**<br>
+User: !addreminder "Club Meeting" 11/25/19<br>
+Bot: Reminder, "Club Meeting" set for November 25th 2019. Type !confirm to confirm<br>
+User: !confirm<br>
+Bot: Reminder Confirmed, User.<br>
 
 # Proposed Composition
 ***
